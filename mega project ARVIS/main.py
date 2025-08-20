@@ -10,7 +10,7 @@ import os # for file operations
 
 recognizer = sr.Recognizer()
 engine = pyttsx3.init()
-newsapi = "08bd796f15f24bb9b7785c12df2fc523"
+newsapi = "newsapihere"
 
 def speak_old(text):
     engine.say(text)
@@ -37,7 +37,7 @@ def speak(text):
 
 def aiprocess(command):
     client = OpenAI(
-    api_key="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",
+    api_key="apikeyhere",
     )
 
     completion = client.chat.completions.create(
